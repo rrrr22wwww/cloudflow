@@ -1,0 +1,3 @@
+# Exclude Next.js frontend directory from GitHub Linguist language statistics
+# so Go reflects the primary backend stack (syntax highlighting and diffs stay intact).
+trade-market/** linguist-detectable=false
